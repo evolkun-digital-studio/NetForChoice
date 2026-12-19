@@ -1,0 +1,137 @@
+
+> prebuild
+> npm run index:chat
+
+
+> index:chat
+> node scripts/index-chat.mjs
+
+Indexed 24 NetForChoice sections
+
+> build
+> vite build
+
+The plugin "vite-tsconfig-paths" is detected. Vite now supports tsconfig paths resolution natively via the resolve.tsconfigPaths option. You can remove the plugin and set resolve.tsconfigPaths: true in your Vite config instead.
+The plugin "vite-tsconfig-paths" is detected. Vite now supports tsconfig paths resolution natively via the resolve.tsconfigPaths option. You can remove the plugin and set resolve.tsconfigPaths: true in your Vite config instead.
+The plugin "vite-tsconfig-paths" is detected. Vite now supports tsconfig paths resolution natively via the resolve.tsconfigPaths option. You can remove the plugin and set resolve.tsconfigPaths: true in your Vite config instead.
+vite v8.1.5 building client environment for production...
+[2K
+transforming...✓ 2859 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/client/assets/google-sans-flex-canadian-aboriginal-opsz-normal-MoGyBIXs.woff2      4.67 kB
+dist/client/assets/google-sans-flex-tifinagh-opsz-normal-C1Hv9dLA.woff2                 4.94 kB
+dist/client/assets/google-sans-flex-syriac-opsz-normal-Drbc99Lz.woff2                  10.41 kB
+dist/client/assets/news-operations-excellence-BoYFgPQ-.webp                            17.25 kB
+dist/client/assets/google-sans-flex-vietnamese-opsz-normal-DzobQV_x.woff2              23.28 kB
+dist/client/assets/news-cloud-gpu-CZ0Klc6r.webp                                        31.79 kB
+dist/client/assets/news-liquid-cooled-ai-DFUHTsX0.webp                                 47.66 kB
+dist/client/assets/news-noida-hall-2-DhzKbYd4.webp                                     51.15 kB
+dist/client/assets/loc-middleeast-FNhZNf8h.jpg                                         57.15 kB
+dist/client/assets/google-sans-flex-nushu-opsz-normal-VR_T0Yj2.woff2                   57.26 kB
+dist/client/assets/google-sans-flex-latin-ext-opsz-normal-A4P5E1g4.woff2               58.67 kB
+dist/client/assets/google-sans-flex-symbols-opsz-normal-CNwqtb1s.woff2                 58.97 kB
+dist/client/assets/google-sans-flex-math-opsz-normal-Df0nBFmk.woff2                    91.43 kB
+dist/client/assets/fiber-cables-2eYyvQXr.jpg                                          106.04 kB
+dist/client/assets/google-sans-flex-latin-opsz-normal-qMzfJKZE.woff2                  119.90 kB
+dist/client/assets/network-corridor-t0NCaa1c.jpg                                      140.59 kB
+dist/client/assets/colocation-campus-CdHUUm06.jpg                                     141.60 kB
+dist/client/assets/gpu-hero-DC4L67az.jpg                                              151.39 kB
+dist/client/assets/about-engineer-Dl8CCjpk.jpg                                        160.95 kB
+dist/client/assets/edge-mumbai-DImHKV4J.jpg                                           200.91 kB
+dist/client/assets/hero-datacenter-BJCbwdFh.jpg                                       202.05 kB
+dist/client/assets/gpu-innovation-DbAplD4Z.jpg                                        202.17 kB
+dist/client/assets/edge-bengaluru-PJ_8QY2V.jpg                                        204.68 kB
+dist/client/assets/edge-noida-BgurmiP5.jpg                                            208.56 kB
+dist/client/assets/edge-campus-C9scILcB.jpg                                           218.03 kB
+dist/client/assets/hero-cloud-exterior-Dz9NlsVQ.png                                 1,865.21 kB
+dist/client/assets/index-fOJvfYOR.css                                                   0.45 kB │ gzip:   0.22 kB
+dist/client/assets/styles-BQxOsARs.css                                                134.61 kB │ gzip:  28.92 kB
+dist/client/assets/gpu-innovation-DRI3GpYB.js                                           0.09 kB │ gzip:   0.10 kB
+dist/client/assets/solutions.cloud-migration-D8GTCvQh.js                                0.18 kB │ gzip:   0.16 kB
+dist/client/assets/services.data-migration-D3jpTdiQ.js                                  0.18 kB │ gzip:   0.16 kB
+dist/client/assets/services.managed-services-BH0Rf8Dt.js                                0.18 kB │ gzip:   0.16 kB
+dist/client/assets/services.network-operations-Bk8rMWHS.js                              0.18 kB │ gzip:   0.16 kB
+dist/client/assets/services.remote-hands-Dx29L0hL.js                                    0.18 kB │ gzip:   0.16 kB
+dist/client/assets/services.security-audits-sbJosrzY.js                                 0.18 kB │ gzip:   0.16 kB
+dist/client/assets/services.server-monitoring-DsTTn4PQ.js                               0.18 kB │ gzip:   0.16 kB
+dist/client/assets/services.soc-as-a-service-9HoYE5Dt.js                                0.18 kB │ gzip:   0.16 kB
+dist/client/assets/award-ZEL0rVUx.js                                                    0.31 kB │ gzip:   0.24 kB
+dist/client/assets/MotionConfig-N1rofgud.js                                             0.46 kB │ gzip:   0.31 kB
+dist/client/assets/layers-Ck_sxqWg.js                                                   0.47 kB │ gzip:   0.27 kB
+dist/client/assets/scan-Jo92pz3T.js                                                     0.50 kB │ gzip:   0.31 kB
+dist/client/assets/edge-campus-DNF1-wX2.js                                              0.61 kB │ gzip:   0.42 kB
+dist/client/assets/fingerprint-pattern-DVYt3dUP.js                                      0.67 kB │ gzip:   0.39 kB
+dist/client/assets/button-2a2VG8bw.js                                                   2.52 kB │ gzip:   1.08 kB
+dist/client/assets/DemoLabel-Cu7fUHPt.js                                                2.95 kB │ gzip:   1.47 kB
+dist/client/assets/dist-Bzshr72N.js                                                     4.48 kB │ gzip:   1.93 kB
+dist/client/assets/solutions.cyber-security-CYzkGILO.js                                 4.61 kB │ gzip:   1.86 kB
+dist/client/assets/ServicePage-BtVnOGp4.js                                              7.33 kB │ gzip:   2.59 kB
+dist/client/assets/login-CfJGHfg9.js                                                    8.79 kB │ gzip:   3.25 kB
+dist/client/assets/EnterpriseSections-Dx3EYJcc.js                                      13.30 kB │ gzip:   3.84 kB
+dist/client/assets/shield-check-C84FzY8n.js                                            16.80 kB │ gzip:   6.34 kB
+dist/client/assets/FloatingWidgets-BdrkgUUE.js                                         17.19 kB │ gzip:   6.50 kB
+dist/client/assets/ai-gpu-server-DoK-naW0.js                                           29.17 kB │ gzip:   8.75 kB
+dist/client/assets/shared-BrUuG2ua.js                                                  29.25 kB │ gzip:   9.82 kB
+dist/client/assets/routes-ByNt9S0j.js                                                  29.66 kB │ gzip:   9.56 kB
+dist/client/assets/edge-datacenters-DPq-WelL.js                                        37.71 kB │ gzip:  11.57 kB
+dist/client/assets/dashboard-BIfGhxkV.js                                               91.98 kB │ gzip:  29.48 kB
+dist/client/assets/dist-BCCmBgM3.js                                                   200.30 kB │ gzip:  66.93 kB
+dist/client/assets/index-M3UL8kHT.js                                                  425.21 kB │ gzip: 136.23 kB
+
+[PLUGIN_TIMINGS] Your build spent significant time in plugins. Here is a breakdown:
+  - vite-tsconfig-paths (56%)
+  - tanstack-start-core:import-protection (29%)
+  - tanstack-start-core:import-protection-transform-cache (14%)
+See https://rolldown.rs/reference/InputOptions.checks#plugintimings for more details.
+
+✓ built in 4.99s
+vite v8.1.5 building ssr environment for production...
+[2K
+transforming...✓ 164 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/server/assets/empty-plugin-adapters-D9UWiqvJ.js         0.22 kB │ gzip:  0.16 kB
+dist/server/assets/shared-aGQOsJ1x.js                        0.27 kB │ gzip:  0.21 kB
+dist/server/assets/gpu-innovation-8coE0SFO.js                0.28 kB │ gzip:  0.16 kB
+dist/server/assets/brand-D7uF---6.js                         0.30 kB │ gzip:  0.22 kB
+dist/server/assets/services.remote-hands-DMkGr7dY.js         0.35 kB │ gzip:  0.23 kB
+dist/server/assets/services.data-migration-C0-dmFAR.js       0.35 kB │ gzip:  0.23 kB
+dist/server/assets/services.security-audits-B4JryUih.js      0.35 kB │ gzip:  0.23 kB
+dist/server/assets/solutions.cloud-migration-BN5zIkiX.js     0.35 kB │ gzip:  0.23 kB
+dist/server/assets/services.managed-services-BqUdkY_R.js     0.35 kB │ gzip:  0.23 kB
+dist/server/assets/services.soc-as-a-service-CLvlyz64.js     0.35 kB │ gzip:  0.23 kB
+dist/server/assets/services.server-monitoring-B6SpoGIr.js    0.36 kB │ gzip:  0.23 kB
+dist/server/assets/services.network-operations-DCk4ErKJ.js   0.36 kB │ gzip:  0.23 kB
+dist/server/assets/edge-campus-DLb0M-no.js                   1.02 kB │ gzip:  0.32 kB
+dist/server/assets/start-CxjCXmAx.js                         1.57 kB │ gzip:  0.71 kB
+dist/server/assets/button-4e95RHCe.js                        2.32 kB │ gzip:  0.93 kB
+dist/server/assets/request-response-hmQd-gLO.js              3.06 kB │ gzip:  1.04 kB
+dist/server/assets/server-monitoring-NMvSJhOt.js             3.07 kB │ gzip:  1.33 kB
+dist/server/assets/network-operations-D2JNqV7A.js            3.07 kB │ gzip:  1.34 kB
+dist/server/assets/managed-services-BywiW1SR.js              3.12 kB │ gzip:  1.39 kB
+dist/server/assets/security-audits-CoVdpUDb.js               3.13 kB │ gzip:  1.37 kB
+dist/server/assets/data-migration-MRmo09kG.js                3.14 kB │ gzip:  1.33 kB
+dist/server/assets/createCsrfMiddleware-B2To0gPJ.js          3.19 kB │ gzip:  1.01 kB
+dist/server/assets/cloud-migration-EdHMojnF.js               3.27 kB │ gzip:  1.37 kB
+dist/server/assets/remote-hands-wXt3KEmj.js                  3.30 kB │ gzip:  1.40 kB
+dist/server/assets/soc-as-a-service-D-dWGHkE.js              3.35 kB │ gzip:  1.40 kB
+dist/server/assets/DemoLabel-CpJtxqgj.js                     4.23 kB │ gzip:  1.71 kB
+dist/server/server.js                                        4.62 kB │ gzip:  1.92 kB
+dist/server/assets/_tanstack-start-manifest_v-BEYS_XhA.js    5.18 kB │ gzip:  1.08 kB
+dist/server/assets/solutions.cyber-security-DcD-i-qV.js      6.22 kB │ gzip:  1.84 kB
+dist/server/assets/shared-cExStEwJ.js                        9.27 kB │ gzip:  2.71 kB
+dist/server/assets/ServicePage-CWkEO_T3.js                  10.26 kB │ gzip:  2.89 kB
+dist/server/assets/cyber-security-DFUoCbkT.js               13.26 kB │ gzip:  4.48 kB
+dist/server/assets/login-DCAd3_uG.js                        13.66 kB │ gzip:  3.79 kB
+dist/server/assets/EnterpriseSections-C23FgwQz.js           16.00 kB │ gzip:  3.67 kB
+dist/server/assets/FloatingWidgets-BZAek5wl.js              26.12 kB │ gzip:  7.91 kB
+dist/server/assets/dashboard-C5pFz-We.js                    30.15 kB │ gzip:  6.41 kB
+dist/server/assets/Header-BjnOIzPk.js                       37.94 kB │ gzip: 10.78 kB
+dist/server/assets/routes-BYkA_jM6.js                       41.44 kB │ gzip: 11.08 kB
+dist/server/assets/ai-gpu-server-rLvHIjPV.js                42.75 kB │ gzip: 10.23 kB
+dist/server/assets/edge-datacenters-BjRT3foH.js             45.83 kB │ gzip: 11.19 kB
+dist/server/assets/server-Cams9ogp.js                       63.57 kB │ gzip: 16.39 kB
+dist/server/assets/router-u1a1aLNt.js                       64.23 kB │ gzip: 19.75 kB
+
+✓ built in 2.30s

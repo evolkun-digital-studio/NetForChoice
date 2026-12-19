@@ -1,0 +1,48 @@
+src/components/BrandLogos.tsx(30,4): error TS2375: Type '{ children: Element; label: string; className: string | undefined; }' is not assignable to type '{ className?: string; children: ReactNode; label: string; }' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'className' are incompatible.
+    Type 'string | undefined' is not assignable to type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+src/components/BrandLogos.tsx(40,4): error TS2375: Type '{ children: Element[]; label: string; className: string | undefined; }' is not assignable to type '{ className?: string; children: ReactNode; label: string; }' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'className' are incompatible.
+    Type 'string | undefined' is not assignable to type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+src/components/BrandLogos.tsx(50,4): error TS2375: Type '{ children: Element[]; label: string; className: string | undefined; }' is not assignable to type '{ className?: string; children: ReactNode; label: string; }' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'className' are incompatible.
+    Type 'string | undefined' is not assignable to type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+src/components/BrandLogos.tsx(64,4): error TS2375: Type '{ children: Element[]; label: string; className: string | undefined; }' is not assignable to type '{ className?: string; children: ReactNode; label: string; }' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'className' are incompatible.
+    Type 'string | undefined' is not assignable to type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+src/components/BrandLogos.tsx(77,4): error TS2375: Type '{ children: Element[]; label: string; className: string | undefined; }' is not assignable to type '{ className?: string; children: ReactNode; label: string; }' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'className' are incompatible.
+    Type 'string | undefined' is not assignable to type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+src/components/BrandLogos.tsx(91,4): error TS2375: Type '{ children: Element; label: string; className: string | undefined; }' is not assignable to type '{ className?: string; children: ReactNode; label: string; }' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'className' are incompatible.
+    Type 'string | undefined' is not assignable to type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+src/components/BrandLogos.tsx(116,4): error TS2375: Type '{ children: Element; label: string; className: string | undefined; }' is not assignable to type '{ className?: string; children: ReactNode; label: string; }' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'className' are incompatible.
+    Type 'string | undefined' is not assignable to type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+src/components/BrandLogos.tsx(137,4): error TS2375: Type '{ children: Element[]; label: string; className: string | undefined; }' is not assignable to type '{ className?: string; children: ReactNode; label: string; }' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'className' are incompatible.
+    Type 'string | undefined' is not assignable to type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+src/components/BrandLogos.tsx(148,4): error TS2375: Type '{ children: Element; label: string; className: string | undefined; }' is not assignable to type '{ className?: string; children: ReactNode; label: string; }' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'className' are incompatible.
+    Type 'string | undefined' is not assignable to type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+src/components/BrandLogos.tsx(184,4): error TS2375: Type '{ children: Element[]; label: string; className: string | undefined; }' is not assignable to type '{ className?: string; children: ReactNode; label: string; }' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'className' are incompatible.
+    Type 'string | undefined' is not assignable to type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+src/components/BrandLogos.tsx(194,4): error TS2375: Type '{ children: Element[]; label: string; className: string | undefined; }' is not assignable to type '{ className?: string; children: ReactNode; label: string; }' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'className' are incompatible.
+    Type 'string | undefined' is not assignable to type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+src/components/BrandLogos.tsx(216,4): error TS2375: Type '{ children: Element; label: string; className: string | undefined; }' is not assignable to type '{ className?: string; children: ReactNode; label: string; }' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'className' are incompatible.
+    Type 'string | undefined' is not assignable to type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
