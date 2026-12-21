@@ -197,7 +197,7 @@ export function Colocation() {
               <div className="flex h-full flex-col justify-end p-6 sm:p-10">
                 <div className="max-w-[460px]">
                   <h3 className="text-[24px] font-normal leading-[1.25] text-white sm:text-[28px]">Hybrid cloud or AI expansion, run it on infrastructure that’s already redundant.</h3>
-                  <p className="mt-3 text-[15px] font-normal leading-[1.6] text-white/75">Flexible colocation lets you keep control of your hardware while we handle power, cooling and security.</p>
+                  {/* <p className="mt-3 text-[15px] font-normal leading-[1.6] text-white/75">Flexible colocation lets you keep control of your hardware while we handle power, cooling and security.</p> */}
                 </div>
               </div>
             </article>
@@ -225,7 +225,7 @@ export function Colocation() {
             </article>
           </FadeUp>
           </div>
-          <FadeUp delay={0.12}>
+          {/* <FadeUp delay={0.12}>
             <article className="grid gap-6 rounded-3xl border border-line p-7 sm:p-9 md:grid-cols-[1fr_1.2fr] md:items-center">
               <img src={campus} alt="Data center building by the water" width={1280} height={768} loading="lazy" className="aspect-[16/10] w-full rounded-2xl object-cover" />
               <div>
@@ -235,7 +235,7 @@ export function Colocation() {
                 </p>
               </div>
             </article>
-          </FadeUp>
+          </FadeUp> */}
         </div>
       </div>
     </section>
@@ -272,9 +272,9 @@ export function Certifications() {
         <ul ref={track} className="mt-10 flex snap-x snap-mandatory gap-4 overflow-x-auto pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
           {CERTS.map((c) => (
             <li key={c.standard} className="w-[78%] shrink-0 snap-start sm:w-[calc(50%-8px)] lg:w-[calc(25%-12px)]">
-              <article className="flex h-full min-h-[220px] flex-col rounded-2xl border border-line bg-white p-6 transition-colors hover:border-ink">
+              <article className="flex h-full min-h-[160px] flex-col rounded-2xl border border-line bg-white p-5 transition-colors hover:border-ink">
                 <Award className="h-6 w-6 text-iris" aria-hidden />
-                <p className="mt-auto pt-10 text-xl font-light text-ink">{c.standard}</p>
+                <p className="mt-auto pt-5 text-xl font-light text-ink">{c.standard}</p>
                 <p className="mt-1 text-sm text-muted-foreground">{c.scope}</p>
               </article>
             </li>
@@ -357,18 +357,18 @@ export function Testimonials() {
           })}
         </ul>
 
-        <div className="mx-auto mt-12 max-w-4xl rounded-3xl border border-line bg-white p-8 sm:p-14" aria-live="polite">
+        <div className="mx-auto mt-12 max-w-4xl rounded-3xl border border-line bg-white p-6 sm:px-10 sm:py-8" aria-live="polite">
           <Stars className="justify-center" />
           <AnimatePresence mode="wait">
-            <motion.figure key={i} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -8 }} transition={{ duration: 0.35 }} className="min-h-[220px] text-center">
-              <blockquote className="mt-6 text-xl font-light leading-relaxed text-ink sm:text-2xl"><span>“{q.quote}”</span></blockquote>
-              <figcaption className="mt-8 flex items-center justify-center gap-3">
+            <motion.figure key={i} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -8 }} transition={{ duration: 0.35 }} className="min-h-[180px] text-center">
+              <blockquote className="mt-4 text-xl font-light leading-relaxed text-ink sm:text-2xl"><span>“{q.quote}”</span></blockquote>
+              <figcaption className="mt-5 flex items-center justify-center gap-3">
                 <span className="grid h-11 w-11 place-items-center rounded-full bg-ink text-sm text-white notranslate" translate="no"><span>{q.name.split(" ").map((p) => p[0]).join("")}</span></span>
                 <span className="text-left"><span className="block text-sm text-ink">{q.name}</span><span className="block text-xs text-muted-foreground">{q.role}</span></span>
               </figcaption>
             </motion.figure>
           </AnimatePresence>
-          <div className="mt-6 flex justify-center gap-1" role="tablist" aria-label="Testimonials">
+          <div className="mt-3 flex justify-center gap-1" role="tablist" aria-label="Testimonials">
             {QUOTES.map((_, n) => (
               <button key={n} type="button" role="tab" aria-selected={n === i} aria-label={`Testimonial ${n + 1}`} onClick={() => setI(n)} className="grid h-10 w-7 place-items-center">
                 <span className={cn("h-1.5 rounded-full transition-all", n === i ? "w-6 bg-ink" : "w-1.5 bg-ink/20")} />
