@@ -12,7 +12,6 @@ dist
 dist-ssr
 .output
 .vinxi
-.tanstack/**
 .nitro
 *.local
 .env
@@ -34,3 +33,9 @@ src/chat/index.generated.json
 *.njsproj
 *.sln
 *.sw?
+
+.next/
+next-env.d.ts
+.open-next/
+.migration/
+*.tsbuildinfo

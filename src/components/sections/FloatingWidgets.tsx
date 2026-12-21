@@ -1,3 +1,5 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
 import { ArrowUp, ArrowUpRight, Square, X } from "lucide-react";
 import { BRAND } from "@/lib/brand";

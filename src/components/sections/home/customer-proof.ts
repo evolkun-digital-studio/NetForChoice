@@ -7,9 +7,24 @@
  * platform profile before this goes public.
  */
 import {
-  AcronisLogo, AdroitLogo, BmwLogo, CarTradeLogo, CpanelLogo, DellPartnerLogo, EcoRentLogo,
-  GoogleLogo, GreenDustLogo, HostAdviceLogo, HostingSeekersLogo, MargErpLogo, MicrosoftPartnerLogo,
-  PwcLogo, SunstarLogo, TrustpilotLogo, WebsitePlanetLogo, type BrandLogo,
+  AcronisLogo,
+  AdroitLogo,
+  BmwLogo,
+  CarTradeLogo,
+  CpanelLogo,
+  DellPartnerLogo,
+  EcoRentLogo,
+  GoogleLogo,
+  GreenDustLogo,
+  HostAdviceLogo,
+  HostingSeekersLogo,
+  MargErpLogo,
+  MicrosoftPartnerLogo,
+  PwcLogo,
+  SunstarLogo,
+  TrustpilotLogo,
+  WebsitePlanetLogo,
+  type BrandLogo,
 } from "@/components/BrandLogos";
 
 export type PlatformRating = {

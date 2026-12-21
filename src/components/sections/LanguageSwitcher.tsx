@@ -1,3 +1,5 @@
+"use client";
+
 import { useEffect, useId, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import type { KeyboardEvent as ReactKeyboardEvent, ReactNode } from "react";
@@ -135,7 +137,7 @@ export function LanguageSwitcher({ current, onSelect, variant = "header", classN
             <ul
               id={listId}
               role="listbox"
-            data-lenis-prevent
+              data-lenis-prevent
               aria-label="Choose language"
               onKeyDown={onMenuKeyDown}
               className={cn(

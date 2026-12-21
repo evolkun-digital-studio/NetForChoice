@@ -1,3 +1,5 @@
+"use client";
+
 import { AppWindow, Cloud, Network, Server, ShieldCheck, Bug } from "lucide-react";
 
 const layers = [

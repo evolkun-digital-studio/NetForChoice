@@ -1,12 +1,14 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
 import { MotionConfig, motion, useInView } from "framer-motion";
 import { ArrowRight, ChevronRight, Pause, Play } from "lucide-react";
 import { BRAND } from "@/lib/brand";
 /* Stand-in photos until the generated 3:4 cloud hosting images are added.
    To swap: save them in src/assets and point these three imports at the new files. */
-import cardA from "@/assets/gpu-innovation.jpg"; // A: cloud server dashboard (front)
-import cardB from "@/assets/hero-datacenter.jpg"; // B: cloud infrastructure illustration
-import cardC from "@/assets/gpu-hero.jpg"; // C: data center close-up
+import cardA from "@/assets/gpu-innovation.jpg?url"; // A: cloud server dashboard (front)
+import cardB from "@/assets/hero-datacenter.jpg?url"; // B: cloud infrastructure illustration
+import cardC from "@/assets/gpu-hero.jpg?url"; // C: data center close-up
 
 /* Card A starts in front; B and C start behind it. Width/height only reserve the
    aspect ratio — object-fit: cover crops each image to the card. */

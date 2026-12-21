@@ -1,3 +1,5 @@
+"use client";
+
 import { forwardRef, useCallback, useEffect, useImperativeHandle, useRef, useState } from "react";
 import type { PointerEvent as ReactPointerEvent } from "react";
 import { MessageCircle } from "lucide-react";
@@ -176,7 +178,10 @@ export const AskLauncher = forwardRef<HTMLButtonElement, Props>(function AskLaun
     >
       <MessageCircle size={16} strokeWidth={1.75} absoluteStrokeWidth aria-hidden />
       <span className="ask-launcher__label">
-        Ask <span className="notranslate" translate="no">Xeno</span>
+        Ask{" "}
+        <span className="notranslate" translate="no">
+          Xeno
+        </span>
       </span>
     </button>
   );
