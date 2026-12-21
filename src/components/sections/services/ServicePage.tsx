@@ -1,3 +1,5 @@
+"use client";
+
 import { MotionConfig } from "framer-motion";
 import { ArrowUpRight, type LucideIcon } from "lucide-react";
 import { Header } from "../Header";

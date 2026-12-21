@@ -1,16 +1,62 @@
 import { writeFile } from "node:fs/promises";
-import { createServer } from "vite";
+import { build } from "esbuild";
 import { fileURLToPath } from "node:url";
-
-// Read the same exported data that feeds the pages, including modules with image imports.
-const vite = await createServer({
-  configFile: false,
-  server: { middlewareMode: true, hmr: false, watch: null },
-  appType: "custom",
-  resolve: { alias: { "@": fileURLToPath(new URL("../src", import.meta.url)) } },
-  optimizeDeps: { noDiscovery: true },
+// Bundle the actual page data; images are URL strings and never enter indexed text.
+const entry = [
+  ["edge", "edge/edge-content.ts"],
+  ["gpu", "gpu/GpuSections.tsx"],
+  ["home", "home/HomeSections.tsx"],
+  ["links", "services/links.ts"],
+  ["cyber", "enterprise/cyber-security.ts"],
+  ...[
+    "data-migration",
+    "managed-services",
+    "network-operations",
+    "remote-hands",
+    "security-audits",
+    "server-monitoring",
+    "soc-as-a-service",
+    "cloud-migration",
+  ].map((slug, i) => ["service" + i, "services/" + slug + ".ts"]),
+];
+const result = await build({
+  stdin: {
+    contents:
+      entry
+        .map(([name, path]) => `export * as ${name} from "./src/components/sections/${path}";`)
+        .join("\n") + '\nexport * as contact from "./src/chat/shared.ts";',
+    resolveDir: process.cwd(),
+    loader: "tsx",
+  },
+  bundle: true,
+  write: false,
+  format: "esm",
+  platform: "node",
+  packages: "external",
+  jsx: "automatic",
+  alias: { "@": fileURLToPath(new URL("../src", import.meta.url)) },
+  plugins: [
+    {
+      name: "asset-url",
+      setup(b) {
+        b.onResolve({ filter: /\.(jpg|png|webp|svg)\?url$/ }, (args) => ({
+          path: args.path,
+          namespace: "asset-url",
+        }));
+        b.onLoad({ filter: /.*/, namespace: "asset-url" }, (args) => ({
+          contents: `export default ${JSON.stringify(args.path.replace("@/", "/src/").replace("?url", ""))};`,
+          loader: "js",
+        }));
+      },
+    },
+  ],
 });
-const sections = (path) => vite.ssrLoadModule("/src/components/sections/" + path);
+const { mkdir } = await import("node:fs/promises");
+await mkdir(".migration", { recursive: true });
+const bundle = new URL("../.migration/chat-data.mjs", import.meta.url);
+await writeFile(bundle, result.outputFiles[0].text);
+const modules = await import(bundle.href + "?t=" + Date.now());
+const sections = async (path) => modules[entry.find(([, value]) => value === path)[0]];
 const chunks = [];
 function add(title, url, parts, draft = false) {
   const prefix = draft ? "Draft overview only. Confirm scope and terms with the team. " : "";
@@ -84,12 +130,12 @@ try {
     "/",
     faq(home.FAQS).filter((t) => !/sample|24×7/i.test(t)),
   );
-  const { contact } = await vite.ssrLoadModule("/src/chat/shared.ts");
+  const { contact } = modules.contact;
   add("Contact NetForChoice", contact, [
     "Contact our team about sales, support, quotes, current pricing or availability through the contact page.",
   ]);
   await writeFile("src/chat/index.generated.json", JSON.stringify(chunks, null, 2) + "\n");
   console.log("Indexed", chunks.length, "NetForChoice sections");
 } finally {
-  await vite.close();
+  // No server or module watcher to close.
 }

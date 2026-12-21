@@ -1,3 +1,5 @@
+"use client";
+
 import type { ReactNode } from "react";
 import { ArrowRight, Award, Check, ChevronRight, Plus, type LucideIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";

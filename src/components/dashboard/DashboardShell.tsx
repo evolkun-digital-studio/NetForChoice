@@ -1,5 +1,7 @@
+"use client";
+
 import { useState, type ReactNode } from "react";
-import { Link } from "@tanstack/react-router";
+import Link from "next/link";
 import {
   LayoutDashboard,
   Layers,
@@ -50,8 +52,8 @@ function Navigation({
       </div>
       <nav aria-label="Customer dashboard" className="flex flex-col gap-1 p-4 text-sm">
         <Link
-          to="/dashboard"
-          onClick={close}
+          href="/dashboard"
+          onClick={() => close?.()}
           aria-current="page"
           className="flex min-h-11 items-center gap-3 rounded-xl bg-iris-soft px-3 font-medium text-iris"
         >
@@ -127,7 +129,10 @@ export function DashboardShell({ children, ...controls }: Controls & { children:
               aria-label="Account menu"
             >
               <span className="grid size-8 place-items-center rounded-full bg-iris text-xs font-medium text-white">
-                {account.name.split(" ").map((part) => part[0]).join("")}
+                {account.name
+                  .split(" ")
+                  .map((part) => part[0])
+                  .join("")}
               </span>
               <span className="hidden sm:inline">{account.name}</span>
               <ChevronDown className="size-4" aria-hidden />
